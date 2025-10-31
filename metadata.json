@@ -1,0 +1,5 @@
+{
+  "name": "Candle Meditation Timer",
+  "description": "A visual meditation timer that uses an interactive, animated burning candle. Light the candle with a match and watch it burn down over a preset time, accompanied by calming candle sounds.",
+  "requestFramePermissions": []
+}
